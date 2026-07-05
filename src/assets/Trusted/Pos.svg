@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <style>
+      .font-pos {
+        font-family: 'Arial Black', 'Impact', sans-serif;
+        font-weight: 900;
+        fill: #F27E2B;
+        font-size: 52px;
+        letter-spacing: -1px;
+      }
+      .font-logistics {
+        font-family: 'Segoe UI', 'Arial', sans-serif;
+        font-weight: bold;
+        font-style: italic;
+        fill: #1D61B4;
+        font-size: 50px;
+        letter-spacing: 0.5px;
+      }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+
+  <g transform="translate(10, -10)">
+    <polygon points="303,60 357,93 357,175 303,135" fill="#1D61B4" />
+
+    <polygon points="240,165 295,133 295,235 240,260" fill="#ED7924" />
+
+    <path d="M 303,137 
+             L 357,165 
+             L 357,260 
+             L 333,248 
+             L 333,212 
+             C 333,195 320,195 315,195 
+             L 303,190 
+             Z" fill="#ED7924" />
+    
+    <polygon points="303,150 322,160 322,175 303,167" fill="#ED7924" />
+
+    <polygon points="240,260 295,235 357,260 299,310" fill="#D32E36" />
+
+    <g id="logo-text">
+      <text x="300" y="380" text-anchor="middle">
+        <tspan class="font-pos">POS</tspan>
+        <tspan class="font-logistics">LOGISTICS</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+export { default as Hero } from './Hero';
+export { default as Partners } from './Partners';
+export { default as About } from './About';
+export { default as Services } from './Services';
+export { default as WhyChooseUs } from './WhyChooseUs';
+export { default as VisionMission } from './VisionMission';
+export { default as ShipmentProcess } from './ShipmentProcess';
+export { default as Statistics } from './Statistics';
+export { default as Testimonials } from './Testimonials';
+export { default as CTA } from './CTA';
+export { default as Products } from './Products';
+export { default as Gallery } from './Gallery';
+export { default as VideoGallery } from './VideoGallery';

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="100%" height="100%">
+  <defs>
+    <style>
+      .text-title {
+        font-family: 'Helvetica Neue', 'Arial', 'Arial Black', sans-serif;
+        font-weight: 900;
+        fill: #211E1E;
+        font-size: 38px;
+        letter-spacing: -0.5px;
+      }
+      .text-subtitle {
+        font-family: 'Helvetica Neue', 'Arial', sans-serif;
+        font-weight: bold;
+        fill: #211E1E;
+        font-size: 25px;
+        letter-spacing: 0.8px;
+      }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+
+  <g transform="translate(10, -10)">
+    <path d="M 235,215 C 160,240 180,310 270,345 C 320,365 410,380 500,365 C 410,360 330,345 285,325 C 215,295 210,250 270,230 Z" fill="#1C355E" />
+
+    <g fill="#37AF35">
+      <polygon points="275,355 282,355 304,225 297,225" />
+      <polygon points="287,355 295,355 317,225 309,225" />
+      <polygon points="300,355 309,355 331,225 322,225" />
+      <polygon points="314,355 323,355 345,225 336,225" />
+      <polygon points="328,355 337,355 359,225 350,225" />
+      <polygon points="342,355 352,355 374,225 364,225" />
+      
+      <polygon points="359,355 393,355 415,225 381,225" />
+      
+      <path d="M 401,225 L 476,225 C 508,225 522,240 514,265 C 508,282 490,291 468,293 C 496,295 503,313 494,337 C 485,355 460,355 423,355 L 379,355 Z M 434,324 L 452,324 C 466,324 471,318 474,307 C 477,297 471,292 457,292 L 440,292 Z M 447,267 L 462,267 C 474,267 479,261 482,254 C 485,246 479,242 466,242 L 452,242 Z" />
+      
+      <path d="M 548,225 C 585,225 605,240 594,267 C 586,287 560,292 536,297 C 525,299 520,305 517,313 C 513,326 525,331 545,331 C 565,331 580,325 593,315 L 573,355 C 540,360 500,355 508,328 C 515,305 540,300 565,293 C 576,290 580,285 582,279 C 585,268 573,260 555,260 C 538,260 522,265 510,273 Z" />
+    </g>
+
+    <path d="M 490,365 C 610,345 640,280 540,215 C 460,165 330,175 220,220 C 300,185 430,180 520,225 C 610,270 590,330 470,364 Z" fill="#142C8B" />
+
+    <text x="400" y="425" text-anchor="middle" class="text-title">PT. INTI BANGUN SELARAS</text>
+    <text x="400" y="465" text-anchor="middle" class="text-subtitle">LOGISTICS &amp; WAREHOUSING</text>
+  </g>
+</svg>
